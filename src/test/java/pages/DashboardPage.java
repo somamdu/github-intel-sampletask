@@ -33,6 +33,7 @@ public class DashboardPage  extends Baseclass {
         String actualTitle = driver.findElement(By.xpath(text_string)).getText();
         System.out.println(actualTitle);
         Assert.assertEquals("Demo Automation Practice Form", actualTitle);
+        driver.close();
 
     }
 
